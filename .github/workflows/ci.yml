@@ -15,5 +15,8 @@ jobs:
       - name: Compile C++ Program
         run: g++ addition.cpp -o addition
 
-      - name: Run C++ Program
-        run: ./addition
+      - name: Compile Test Program
+        run: g++ test_addition.cpp -o test_addition
+
+      - name: Run Automated Tests
+        run: ./test_addition

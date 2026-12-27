@@ -8,8 +8,16 @@ int add(int a, int b)
 
 int main()
 {
-    int a = 10;
-    int b = 20;
+    int a, b;
+
+    cout << "Enter two numbers: ";
+    cin >> a >> b;
+
+    if (cin.fail())
+    {
+        cout << "Invalid input!" << endl;
+        return 1;
+    }
 
     cout << "Addition: " << add(a, b) << endl;
 
