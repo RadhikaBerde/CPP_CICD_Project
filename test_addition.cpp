@@ -1,11 +1,8 @@
 #include <iostream>
 #include <cassert>
-using namespace std;
+#include "addition.h"
 
-int add(int a, int b)
-{
-    return a + b;
-}
+using namespace std;
 
 int main()
 {

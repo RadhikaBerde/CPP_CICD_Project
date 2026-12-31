@@ -13,10 +13,10 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Compile C++ Program
-        run: g++ addition.cpp -o addition
+        run: g++ addition.cpp addition_logic.cpp -o addition
 
       - name: Compile Test Program
-        run: g++ test_addition.cpp -o test_addition
+        run: g++ test_addition.cpp addition_logic.cpp -o test_addition
 
       - name: Run Automated Tests
         run: ./test_addition
